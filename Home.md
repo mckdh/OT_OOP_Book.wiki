@@ -30,27 +30,28 @@
 		1. UML 다이어그램 종류
 		1. UML 다이어그램 활용 방법
 		1. 클래스 다이어그램
-1. 객체지향의 기본 요소 5가지
-	1. 객체(Object)
-	1. 클래스(Class)
-	1. 속성(Attribute)
-	1. 메소드(Method)
-	1. 생성자 (Constructor)
-1. 객체지향의 근본 조건 7가지
-	1. 객체지향 보물지도
-	1. 상속(세로)(Inheritance)
-	1. 오버로딩(Overloading)
-	1. 오버라이딩(Overriding)
-	1. 폴리모피즘(Polymorphism) 
-	1. 캡슐화(Encapsulation) 
-	1. 인터페이스(Interface) 
-	1. 위임(가로)(Delegation)
-1. 객체지향 구현 원리 5가지
-	1. SRP(Single Responsibility Principle) 
-	1. OCP(Open Closed Principle) 
-	1. LSP(Liskov Substitution Principle) 
-	1. ISP(Interface Segregation Principle) 
-	1. DRY(Don’t Repeat Yourself)/DIP(Dependency Inversion Principle)
+1. 객체지향의 넓이
+	1. 객체지향의 기본 요소 5가지
+		1. 객체(Object)
+		1. 클래스(Class)
+		1. 속성(Attribute)
+		1. 메소드(Method)
+		1. 생성자 (Constructor)
+	1. 객체지향의 근본 조건 7가지
+		1. 객체지향 보물지도
+		1. 상속(세로)(Inheritance)
+		1. 오버로딩(Overloading)
+		1. 오버라이딩(Overriding)
+		1. 폴리모피즘(Polymorphism) 
+		1. 캡슐화(Encapsulation) 
+		1. 인터페이스(Interface) 
+		1. 위임(가로)(Delegation)
+	1. 객체지향 구현 원리 5가지
+		1. SRP(Single Responsibility Principle) 
+		1. OCP(Open Closed Principle) 
+		1. LSP(Liskov Substitution Principle) 
+		1. ISP(Interface Segregation Principle) 
+		1. DRY(Don’t Repeat Yourself)/DIP(Dependency Inversion Principle)
 1. 디자인패턴의 깊이 
 	1. Strategy pattern
 		1. 개요│이야기│적용│위기│해결│정리│현장
