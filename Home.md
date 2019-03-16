@@ -36,7 +36,7 @@
 		1. 객체(Object)
 		1. 클래스(Class)
 		1. 속성(Attribute)
-		[1. 메소드(Method)](https://github.com/mckdh/OT_OOP_Book/wiki/3.i.d.-%EB%A9%94%EC%86%8C%EB%93%9C(Method))
+		1. [메소드(Method)](https://github.com/mckdh/OT_OOP_Book/wiki/3.i.d.-%EB%A9%94%EC%86%8C%EB%93%9C(Method))
 		1. 생성자 (Constructor)
 	1. 객체지향의 근본 조건 7가지
 		1. 객체지향 보물지도
