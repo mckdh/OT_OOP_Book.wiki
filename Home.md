@@ -1,7 +1,7 @@
 ## 객체지향 프로그래밍 (한번 읽으면 두번 깨닫는) e비즈북스
 
 ## 미리보기
-[3.1.d. 메소드](https://github.com/mckdh/OT_OOP_Book/wiki)
+* [3.1.d. 메소드](https://github.com/mckdh/OT_OOP_Book/wiki/3.i.d.-%EB%A9%94%EC%86%8C%EB%93%9C(Method))
 * 3.ii.g. 인터페이스(Inteface)
 
 ## 목차
