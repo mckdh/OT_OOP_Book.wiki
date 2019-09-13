@@ -5,6 +5,27 @@
 1. The tools that help OOP
 	1. The tools of thinking for OOP(Observation, Abstraction, Pattern recognition)
 	1. UML
+1. The area of OOP
+	1. The basic elements for OOP
+		1. Object, Class, Attribute, Method, Constructor
+	1. The basic technique for OOP
+ 		1. Outline, Inheritance, Overloading, Overriding, Polymorphism, Encapsulation, Interface, Delegation
+ 	1. The principle for OOP
+		1.	SRP(Single Responsibility Principle)
+		1.	OCP(Open Closed Principle)
+		1.	LSP(Liskov Substitution Principle)
+		1.	ISP(Interface Segregation Principle)
+		1.	DRY(Don’t Repeat Yourself)/DIP(Dependency Inversion Principle)
+1. The depth of design pattern
+	1. Strategy pattern
+	1. State pattern
+	1. Template method pattern
+	1. Decorator pattern
+1. a Point for OOP
+	1. a point for OOP
+	1. Objective-C and Spring Framework
+	1. RDB
+	1. Functional Programming
 
 ## 객체지향 프로그래밍 (한번 읽으면 두번 깨닫는) e비즈북스
 
