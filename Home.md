@@ -1,11 +1,11 @@
-## Table of Contents in this book
-1. The way of turning around
-	1. The way of turning around for the definition and goal of OOP
-	1. The way of turning around for the stereotype of OOP
+## Table of Contents in my book, Object Oriented Programming
+1. Thinking differently about OOP
+	1. The thinking differently about the definition and goal of OOP
+	1. Changing the stereotype of OOP
 1. The tools that help OOP
 	1. The tools of thinking for OOP(Observation, Abstraction, Pattern recognition)
 	1. UML
-1. The area of OOP
+1. The Area of OOP
 	1. The basic elements for OOP
 		1. Object, Class, Attribute, Method, Constructor
 	1. The basic technique for OOP
@@ -16,13 +16,13 @@
 		1.	LSP(Liskov Substitution Principle)
 		1.	ISP(Interface Segregation Principle)
 		1.	DRY(Don’t Repeat Yourself)/DIP(Dependency Inversion Principle)
-1. The depth of design pattern
+1. The Depth of Design Pattern
 	1. Strategy pattern
 	1. State pattern
 	1. Template method pattern
 	1. Decorator pattern
-1. a Point for OOP
-	1. a point for OOP
+1. Main Point of OOP
+	1. Main Point of OOP
 	1. Objective-C and Spring Framework
 	1. RDB
 	1. Functional Programming
