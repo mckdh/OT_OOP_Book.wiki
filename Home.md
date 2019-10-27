@@ -116,6 +116,6 @@ p164, 중간, 인자값->메소드명으로 수정
 
 p203, [코드 4-1]을 보았을 때 - armorPower += cockpit.amorPower(); 
 
-p239, 7번째 줄에 State pattern이 아니라 State patten <- 이부분 오타 맞습니다. 오탈자 게시판에 곧 올리고 2쇄때 수정하겠습니다.
+p239, 7번째 줄에 State pattern이 아니라 State patten
 
 * 혹시 오타/오류 발견하실 경우, airqjang@gmail.com등으로 연락주시면 감사합니다.
